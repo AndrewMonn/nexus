@@ -1,0 +1,42 @@
+[
+  {
+    "id": "gramatica-acuerdo-genero",
+    "categoria": "gramatica",
+    "prioridad": 75,
+    "tipo": "regex",
+    "patron": "\\b(la|las|una|unas)\\s+(\\w+)o\\b",
+    "condiciones": [],
+    "mensaje": "Posible desacuerdo de género: artículo femenino con sustantivo masculino",
+    "explicacionId": "acuerdo-genero",
+    "ejemplos": [
+      {
+        "incorrecto": "la libro está en la mesa",
+        "correcto": "el libro está en la mesa",
+        "descripcion": "Artículo masculino para sustantivo masculino"
+      }
+    ],
+    "correcciones": [],
+    "habilitada": true,
+    "descripcion": "Detecta desacuerdos de género entre artículo y sustantivo"
+  },
+  {
+    "id": "gramatica-acuerdo-numero",
+    "categoria": "gramatica",
+    "prioridad": 75,
+    "tipo": "regex",
+    "patron": "\\b(el|uno|un)\\s+(\\w+)s\\b",
+    "condiciones": [],
+    "mensaje": "Posible desacuerdo de número: artículo singular con sustantivo plural",
+    "explicacionId": "acuerdo-numero",
+    "ejemplos": [
+      {
+        "incorrecto": "el libros están en la estantería",
+        "correcto": "los libros están en la estantería",
+        "descripcion": "Artículo plural para sustantivo plural"
+      }
+    ],
+    "correcciones": [],
+    "habilitada": true,
+    "descripcion": "Detecta desacuerdos de número entre artículo y sustantivo"
+  }
+]

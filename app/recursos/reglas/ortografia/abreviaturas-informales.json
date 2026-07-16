@@ -1,0 +1,21 @@
+{
+  "id": "ortografia-abreviaturas-informales",
+  "categoria": "ortografia",
+  "prioridad": 70,
+  "tipo": "regex",
+  "patron": "\\b(pq|xq|tmb|tbn)\\b",
+  "banderasRegex": "gi",
+  "mensaje": "Abreviatura informal. En texto formal, escribí la palabra completa.",
+  "explicacionId": "exp-abreviaturas-informales",
+  "habilitada": true,
+  "ejemplos": [
+    { "incorrecto": "pq no vienes", "correcto": "porque no vienes", "descripcion": "Abreviatura de chat" }
+  ],
+  "correcciones": [
+    { "reemplazo": "porque" },
+    { "reemplazo": "porque" },
+    { "reemplazo": "también" },
+    { "reemplazo": "también" }
+  ],
+  "gruposCorreccion": [true, true, true, true]
+}

@@ -1,0 +1,52 @@
+[
+  {
+    "id": "hunspell-ortografia",
+    "titulo": "Verificación ortográfica con diccionario",
+    "descripcion": "La palabra no se encuentra en el diccionario español. Esto puede indicar un error de ortografía o una palabra no reconocida.",
+    "fundamento": "El corrector ortográfico verifica palabras contra un diccionario hunspell. Si la palabra no existe, se sugiere revisar la escritura.",
+    "ejemploIncorrecto": "Esto es un testo de verificación",
+    "ejemploCorrecto": "Esto es un texto de verificación",
+    "referencia": "Diccionario de la lengua española - RAE",
+    "categoria": "ortografia"
+  },
+  {
+    "id": "acuerdo-genero",
+    "titulo": "Acuerdo de género entre artículo y sustantivo",
+    "descripcion": "En español, el artículo debe concordar en género con el sustantivo que precede.",
+    "fundamento": "La concordancia de género es una regla gramatical fundamental en español. El artículo determinado o indeterminado debe coincidir con el género del sustantivo.",
+    "ejemploIncorrecto": "la libro está en la mesa",
+    "ejemploCorrecto": "el libro está en la mesa",
+    "referencia": "RAE - Concordancia gramatical",
+    "categoria": "gramatica"
+  },
+  {
+    "id": "acuerdo-numero",
+    "titulo": "Acuerdo de número entre artículo y sustantivo",
+    "descripcion": "En español, el artículo debe concordar en número con el sustantivo que precede.",
+    "fundamento": "La concordancia de número es una regla gramatical fundamental en español. El artículo determinado o indeterminado debe coincidir en número con el sustantivo.",
+    "ejemploIncorrecto": "el libros están en la estantería",
+    "ejemploCorrecto": "los libros están en la estantería",
+    "referencia": "RAE - Concordancia gramatical",
+    "categoria": "gramatica"
+  },
+  {
+    "id": "voseo-regionalismo",
+    "titulo": "Uso del voseo",
+    "descripcion": "El voseo es una variante lingüística propia de algunas regiones hispanoamericanas. En español neutro se prefiere el tuteo.",
+    "fundamento": "El voseo utiliza 'vos' en lugar de 'tú' y tiene conjugaciones verbales específicas. Es válido en sus regiones de uso, pero en contextos formales o neutros se recomienda el tuteo.",
+    "ejemploIncorrecto": "vos tenés que estudiar más",
+    "ejemploCorrecto": "tú tienes que estudiar más",
+    "referencia": "RAE - Voseo",
+    "categoria": "regionalismos"
+  },
+  {
+    "id": "voseo-imperativo",
+    "titulo": "Imperativo de voseo",
+    "descripcion": "El imperativo de voseo tiene formas específicas que difieren del imperativo de tuteo.",
+    "fundamento": "En el imperativo, el voseo elimina la terminación '-d' del tuteo (ven → vení, sal → salí). En español neutro se prefiere el imperativo de tuteo.",
+    "ejemploIncorrecto": "andá a la tienda y comprá leche",
+    "ejemploCorrecto": "ve a la tienda y compra leche",
+    "referencia": "RAE - Imperativo",
+    "categoria": "regionalismos"
+  }
+]

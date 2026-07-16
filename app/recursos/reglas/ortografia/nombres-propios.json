@@ -1,0 +1,30 @@
+{
+  "id": "ortografia-nombres-propios",
+  "categoria": "ortografia",
+  "prioridad": 75,
+  "tipo": "regex",
+  "patron": "\\b(Andres|Jose|Jesus|Angel|Maria|Fernandez|Garcia|Lopez|Martinez|Rodriguez|Hernandez|Sanchez|Diaz)\\b",
+  "banderasRegex": "g",
+  "mensaje": "Nombre o apellido sin tilde. En español lleva tilde según las reglas de acentuación.",
+  "explicacionId": "exp-nombres-propios",
+  "habilitada": true,
+  "ejemplos": [
+    { "incorrecto": "Soy Andres", "correcto": "Soy Andrés", "descripcion": "Andrés con tilde" }
+  ],
+  "correcciones": [
+    { "reemplazo": "Andrés" },
+    { "reemplazo": "José" },
+    { "reemplazo": "Jesús" },
+    { "reemplazo": "Ángel" },
+    { "reemplazo": "María" },
+    { "reemplazo": "Fernández" },
+    { "reemplazo": "García" },
+    { "reemplazo": "López" },
+    { "reemplazo": "Martínez" },
+    { "reemplazo": "Rodríguez" },
+    { "reemplazo": "Hernández" },
+    { "reemplazo": "Sánchez" },
+    { "reemplazo": "Díaz" }
+  ],
+  "gruposCorreccion": [true, true, true, true, true, true, true, true, true, true, true, true, true]
+}

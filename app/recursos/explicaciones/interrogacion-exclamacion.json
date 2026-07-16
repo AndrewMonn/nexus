@@ -1,0 +1,9 @@
+{
+  "id": "interrogacion-exclamacion",
+  "titulo": "Signos de interrogación y exclamación",
+  "descripcion": "Las oraciones interrogativas y exclamativas requieren signos de apertura (¿ ¡) y cierre (? !). Ambos signos son obligatorios.",
+  "fundamento": "En español, a diferencia de otros idiomas, las preguntas y exclamaciones se encierran entre signos dobles: de apertura y de cierre. La omisión del signo de cierre es un error ortográfico frecuente.",
+  "ejemploIncorrecto": "¿cómo estás, ¡qué sorpresa",
+  "ejemploCorrecto": "¿cómo estás?, ¡qué sorpresa!",
+  "referencia": "RAE - Ortografía de la lengua española, §§ 5.1-5.3"
+}

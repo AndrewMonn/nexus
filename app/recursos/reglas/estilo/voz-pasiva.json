@@ -1,0 +1,17 @@
+{
+  "id": "voz-pasiva-por",
+  "categoria": "estilo",
+  "prioridad": 30,
+  "tipo": "regex",
+  "patron": "\\b(es|fue|será|ha sido|había sido)\\s+(hecho|realizado|ejecutado|completado)\\s+(por)\\b",
+  "banderasRegex": "gi",
+  "condiciones": [],
+  "mensaje": "La construcción pasiva puede reemplazarse por la voz activa para mayor claridad y concisión.",
+  "explicacionId": "voz-pasiva",
+  "ejemplos": [
+    { "incorrecto": "fue hecho por Juan", "correcto": "Juan lo hizo" }
+  ],
+  "correcciones": [{ "reemplazo": "$1 $2" }],
+  "habilitada": true,
+  "descripcion": "Voz pasiva con 'por'"
+}

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="80" fill="#09090b"/>
+  <rect x="16" y="16" width="480" height="480" rx="64" fill="none" stroke="#16a34a" stroke-width="4" opacity="0.3"/>
+  <g transform="translate(256,256)">
+    <text x="0" y="20" text-anchor="middle" font-family="system-ui, sans-serif" font-weight="800" font-size="180" fill="#16a34a">N</text>
+    <line x1="-80" y1="60" x2="80" y2="60" stroke="#16a34a" stroke-width="6" stroke-linecap="round"/>
+    <circle cx="0" cy="100" r="10" fill="#16a34a" opacity="0.6"/>
+  </g>
+</svg>

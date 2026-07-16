@@ -1,0 +1,16 @@
+{
+  "id": "ortografia-qie-qe",
+  "categoria": "ortografia",
+  "prioridad": 90,
+  "tipo": "regex",
+  "patron": "\\b(qie|qe)\\b",
+  "banderasRegex": "gi",
+  "mensaje": "Error tipográfico. La forma correcta es «que».",
+  "explicacionId": "exp-errores-tipograficos",
+  "habilitada": true,
+  "ejemplos": [
+    { "incorrecto": "qie sabes", "correcto": "que sabes", "descripcion": "Error tipográfico" }
+  ],
+  "correcciones": [{ "reemplazo": "que" }],
+  "gruposCorreccion": [true]
+}

@@ -1,0 +1,88 @@
+[
+  {
+    "id": "puntuacion-cuatro-puntos",
+    "categoria": "puntuacion",
+    "prioridad": 60,
+    "tipo": "regex",
+    "patron": "\\.{4,}",
+    "banderasRegex": "g",
+    "condiciones": [],
+    "mensaje": "La elipsis se escribe con tres puntos suspensivos (...). Los puntos adicionales deben eliminarse.",
+    "explicacionId": "puntuacion-duplicada",
+    "ejemplos": [
+      { "incorrecto": "hola....", "correcto": "hola..." }
+    ],
+    "correcciones": [{ "reemplazo": "..." }],
+    "habilitada": true,
+    "descripcion": "Cuatro o más puntos → tres puntos"
+  },
+  {
+    "id": "puntuacion-dos-puntos-espacio",
+    "categoria": "puntuacion",
+    "prioridad": 60,
+    "tipo": "regex",
+    "patron": "\\.\\.(?=[\\s.,;:!?)\\)]|$)",
+    "banderasRegex": "g",
+    "condiciones": [],
+    "mensaje": "Si desea indicar una pausa o suspensión, use tres puntos (...). Dos puntos no son una elipsis válida.",
+    "explicacionId": "puntuacion-duplicada",
+    "ejemplos": [
+      { "incorrecto": "hola.. amigo", "correcto": "hola... amigo" }
+    ],
+    "correcciones": [{ "reemplazo": "..." }],
+    "habilitada": true,
+    "descripcion": "Dos puntos antes de espacio/puntuación → elipsis"
+  },
+  {
+    "id": "puntuacion-dos-puntos-letra",
+    "categoria": "puntuacion",
+    "prioridad": 80,
+    "tipo": "regex",
+    "patron": "\\.\\.([a-záéíóúñ])",
+    "banderasRegex": "g",
+    "condiciones": [],
+    "mensaje": "Puntuación duplicada seguida de minúscula. Se reemplaza por punto, espacio y mayúscula.",
+    "explicacionId": "puntuacion-duplicada",
+    "ejemplos": [
+      { "incorrecto": "hola..amigo", "correcto": "hola. Amigo" }
+    ],
+    "correcciones": [{ "reemplazo": ". $1" }],
+    "gruposCorreccion": [false, true],
+    "habilitada": true,
+    "descripcion": "Puntuación duplicada + minúscula → punto, espacio, mayúscula"
+  },
+  {
+    "id": "puntuacion-punto-post-signo",
+    "categoria": "puntuacion",
+    "prioridad": 65,
+    "tipo": "regex",
+    "patron": "[?!][?.!]*\\.",
+    "banderasRegex": "g",
+    "condiciones": [],
+    "mensaje": "Los signos de interrogación y exclamación ya incluyen cierre. No debe añadirse punto después.",
+    "explicacionId": "puntuacion-duplicada",
+    "ejemplos": [
+      { "incorrecto": "¿Qué?.", "correcto": "¿Qué?" }
+    ],
+    "correcciones": [{ "reemplazo": "" }],
+    "habilitada": true,
+    "descripcion": "Punto después de signo de interrogación/exclamación"
+  },
+  {
+    "id": "puntuacion-coma-punto",
+    "categoria": "puntuacion",
+    "prioridad": 65,
+    "tipo": "regex",
+    "patron": ",\\.(?![\\d])",
+    "banderasRegex": "g",
+    "condiciones": [],
+    "mensaje": "No se usa punto después de coma. Use uno u otro para separar ideas.",
+    "explicacionId": "puntuacion-duplicada",
+    "ejemplos": [
+      { "incorrecto": "hola,. mundo", "correcto": "hola. mundo" }
+    ],
+    "correcciones": [{ "reemplazo": "." }],
+    "habilitada": true,
+    "descripcion": "Coma seguida de punto (excepto decimales)"
+  }
+]

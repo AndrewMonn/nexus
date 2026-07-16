@@ -1,0 +1,9 @@
+{
+  "id": "preposiciones",
+  "titulo": "Uso de preposiciones",
+  "descripcion": "Las preposiciones establecen relaciones entre palabras. Algunas expresiones preposicionales tienen una forma estándar que debe respetarse.",
+  "fundamento": "La RAE establece formas normativas para expresiones preposicionales frecuentes. \"Con base en\" es la forma recomendada sobre \"en base a\". \"Mediante\" no admite preposición complementaria. \"A través de\" lleva tilde diacrítica.",
+  "ejemploIncorrecto": "en base a los resultados, mediante de, a traves de",
+  "ejemploCorrecto": "con base en los resultados, mediante, a través de",
+  "referencia": "RAE - Diccionario panhispánico de dudas, 2005"
+}

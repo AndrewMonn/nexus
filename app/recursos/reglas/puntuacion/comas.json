@@ -1,0 +1,104 @@
+[
+  {
+    "id": "coma-antes-de-pero",
+    "categoria": "puntuacion",
+    "prioridad": 82,
+    "tipo": "regex",
+    "patron": "[^.!?¡¿,]\\s+(pero)\\b",
+    "banderasRegex": "gi",
+    "condiciones": [],
+    "mensaje": "La conjunción adversativa \"pero\" suele ir precedida de coma.",
+    "explicacionId": "comas",
+    "ejemplos": [
+      { "incorrecto": "es caro pero bueno", "correcto": "es caro, pero bueno" }
+    ],
+    "correcciones": [],
+    "habilitada": true,
+    "descripcion": "Coma antes de pero"
+  },
+  {
+    "id": "coma-antes-de-sin-embargo",
+    "categoria": "puntuacion",
+    "prioridad": 80,
+    "tipo": "regex",
+    "patron": "[^.!?¡¿]\\s+(sin\\s+embargo)\\b",
+    "banderasRegex": "gi",
+    "condiciones": [],
+    "mensaje": "\"Sin embargo\" suele ir precedido de punto y seguido o punto y coma, no directamente después de texto sin separación.",
+    "explicacionId": "comas",
+    "ejemplos": [
+      { "incorrecto": "es bueno sin embargo es caro", "correcto": "es bueno; sin embargo, es caro" }
+    ],
+    "correcciones": [],
+    "habilitada": true,
+    "descripcion": "Coma/semicolon antes de sin embargo"
+  },
+  {
+    "id": "coma-antes-de-ademas",
+    "categoria": "puntuacion",
+    "prioridad": 78,
+    "tipo": "regex",
+    "patron": "[^.!?¡¿,]\\s+(además)\\b",
+    "banderasRegex": "gi",
+    "condiciones": [],
+    "mensaje": "El conector adverbial \"además\" suele ir precedido de coma.",
+    "explicacionId": "comas",
+    "ejemplos": [
+      { "incorrecto": "es bueno además es útil", "correcto": "es bueno, además, es útil" }
+    ],
+    "correcciones": [],
+    "habilitada": true,
+    "descripcion": "Coma antes de además"
+  },
+  {
+    "id": "coma-antes-de-por-consiguiente",
+    "categoria": "puntuacion",
+    "prioridad": 78,
+    "tipo": "regex",
+    "patron": "[^.!?¡¿]\\s+(por\\s+consiguiente)\\b",
+    "banderasRegex": "gi",
+    "condiciones": [],
+    "mensaje": "\"Por consiguiente\" suele ir precedido de punto y seguido o punto y coma.",
+    "explicacionId": "comas",
+    "ejemplos": [
+      { "incorrecto": "llueve por consiguiente no salgo", "correcto": "llueve; por consiguiente, no salgo" }
+    ],
+    "correcciones": [],
+    "habilitada": true,
+    "descripcion": "Coma/semicolon antes de por consiguiente"
+  },
+  {
+    "id": "coma-antes-de-o",
+    "categoria": "puntuacion",
+    "prioridad": 75,
+    "tipo": "regex",
+    "patron": "\\w\\s+(o)\\s+\\w",
+    "banderasRegex": "gi",
+    "condiciones": [],
+    "mensaje": "En enumeraciones de tres o más elementos, use coma antes de \"y\" o \"o\" (coma de serie).",
+    "explicacionId": "comas",
+    "ejemplos": [
+      { "incorrecto": "rojo azul o verde", "correcto": "rojo, azul o verde" }
+    ],
+    "correcciones": [],
+    "habilitada": false,
+    "descripcion": "Coma de serie antes de o (deshabilitada: requiere contexto de enumeración)"
+  },
+  {
+    "id": "coma-doble-antes-de-y",
+    "categoria": "puntuacion",
+    "prioridad": 80,
+    "tipo": "regex",
+    "patron": ",\\s*,",
+    "banderasRegex": "gi",
+    "condiciones": [],
+    "mensaje": "No deben usar comas consecutivas sin elemento intermedio.",
+    "explicacionId": "comas",
+    "ejemplos": [
+      { "incorrecto": "compró pan, , leche", "correcto": "compró pan, leche" }
+    ],
+    "correcciones": [{ "reemplazo": "," }],
+    "habilitada": true,
+    "descripcion": "Coma doble consecutiva"
+  }
+]

@@ -1,0 +1,9 @@
+{
+  "id": "muletillas",
+  "titulo": "Muletillas",
+  "descripcion": "Palabras o expresiones coloquiales que debilitan el texto. \"Pues\", \"bueno\", \"o sea\", \"así que\" son muletillas comunes.",
+  "fundamento": "Las muletillas son marcadores del habla coloquial que no aportan significado. En texto escrito formal, deben eliminarse o reemplazarse por conectores apropiados.",
+  "ejemploIncorrecto": "pues bien, bueno pues, o sea que, así que voy",
+  "ejemploCorrecto": "bien, es decir que, por lo tanto voy",
+  "referencia": "RAE -Diccionario panhispánico de dudas, entrada 'pues'"
+}

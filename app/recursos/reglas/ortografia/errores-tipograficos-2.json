@@ -1,0 +1,16 @@
+{
+  "id": "ortografia-hoal",
+  "categoria": "ortografia",
+  "prioridad": 90,
+  "tipo": "regex",
+  "patron": "\\b(hoal)\\b",
+  "banderasRegex": "gi",
+  "mensaje": "Error tipográfico. «Hoal» no existe. La forma correcta es «hola».",
+  "explicacionId": "exp-errores-tipograficos",
+  "habilitada": true,
+  "ejemplos": [
+    { "incorrecto": "Hoal como estas", "correcto": "Hola cómo estás", "descripcion": "Letras intercambiadas" }
+  ],
+  "correcciones": [{ "reemplazo": "hola" }],
+  "gruposCorreccion": [true]
+}

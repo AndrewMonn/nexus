@@ -1,0 +1,9 @@
+{
+  "id": "casing",
+  "titulo": "Casing incorrecto (mayúsculas intercaladas)",
+  "descripcion": "Palabras con mayúsculas mal colocadas: \"NoMbre\", \"hOLA\", \"eSto\".",
+  "fundamento": "En español, las mayúsculas se usan al inicio de oración, en nombres propios y en siglas. No se intercalan dentro de palabras. La forma correcta es primera mayúscula si corresponde, resto minúsculas.",
+  "ejemploIncorrecto": "NoMbre, hOLA, eSto, aNdrEs",
+  "ejemploCorrecto": "Nombre, Hola, Esto, Andrés",
+  "referencia": "RAE - Ortografía de la lengua española, cap. 2"
+}

@@ -1,0 +1,23 @@
+{
+  "id": "ortografia-confusion-bv",
+  "categoria": "ortografia",
+  "prioridad": 85,
+  "tipo": "regex",
+  "patron": "\\b(bamos|bolver|bida|cerbeza|haver)\\b",
+  "banderasRegex": "gi",
+  "mensaje": "Confusión B/V. En español, estas palabras se escriben con V.",
+  "explicacionId": "exp-confusion-bv",
+  "habilitada": true,
+  "descripcion": "Detecta errores de confusión entre B y V.",
+  "ejemplos": [
+    { "incorrecto": "bamos a la playa", "correcto": "vamos a la playa", "descripcion": "V, no B" }
+  ],
+  "correcciones": [
+    { "reemplazo": "vamos" },
+    { "reemplazo": "volver" },
+    { "reemplazo": "vida" },
+    { "reemplazo": "cerveza" },
+    { "reemplazo": "haber" }
+  ],
+  "gruposCorreccion": [true, true, true, true, true]
+}

@@ -1,0 +1,31 @@
+{
+  "id": "ortografia-acento-diacritico",
+  "categoria": "ortografia",
+  "prioridad": 80,
+  "tipo": "lista",
+  "patron": "tambien,aun,cuanto,cuanta,cuantos,cuantas,como,fue,sera,estara,tendra,habra,podra,debera,quiza",
+  "mensaje": "Posible falta de tilde diacrítica. Verifique si la palabra requiere acento.",
+  "explicacionId": "exp-acento-diacritico",
+  "habilitada": true,
+  "descripcion": "Detecta confusión entre palabras homógrafas sin tilde. Lista reducida a palabras donde el acento es necesario en la mayoría de contextos.",
+  "ejemplos": [
+    {
+      "incorrecto": "yo tambien fui",
+      "correcto": "yo también fui"
+    },
+    {
+      "incorrecto": "aun no llega",
+      "correcto": "aún no llega"
+    }
+  ],
+  "correcciones": [],
+  "condiciones": [
+    {
+      "tipo": "exclusion",
+      "descripcion": "Excluir palabras funcionales que frecuentemente aparecen sin tilde de forma válida.",
+      "parametros": {
+        "lista": ["el", "la", "los", "las", "un", "una", "te", "de", "se", "mi", "si", "tu", "su", "me", "le", "nos", "les"]
+      }
+    }
+  ]
+}

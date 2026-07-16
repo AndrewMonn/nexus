@@ -1,0 +1,18 @@
+{
+  "id": "mayusculas-post-punto",
+  "categoria": "puntuacion",
+  "prioridad": 65,
+  "tipo": "regex",
+  "patron": "\\.\\s+([a-záéíóúñ])",
+  "banderasRegex": "g",
+  "condiciones": [],
+  "mensaje": "Después de un punto, la siguiente palabra debe comenzar con mayúscula.",
+  "explicacionId": "mayusculas-post-puntuacion",
+  "ejemplos": [
+    { "incorrecto": "hola. amigo", "correcto": "hola. Amigo" }
+  ],
+  "correcciones": [{ "reemplazo": ". $1" }],
+  "gruposCorreccion": [false, true],
+  "habilitada": true,
+  "descripcion": "Mayúscula después de punto"
+}

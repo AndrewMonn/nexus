@@ -1,0 +1,9 @@
+{
+  "id": "concordancia-sujeto-verbo",
+  "titulo": "Concordancia sujeto-verbo",
+  "descripcion": "El verbo debe conjugarse según el sujeto de la oración: yo tengo, tú tienes, él tiene, nosotros tenemos, ellos tienen, usted tiene.",
+  "fundamento": "En español, el verbo se conjuga según persona y número. Cada pronombre personal tiene una forma verbal específica. Usar la conjugación incorrecta altera la gramática de la oración.",
+  "ejemploIncorrecto": "yo tiene hambre, ellos tengo hambre, usted tengo hambre",
+  "ejemploCorrecto": "yo tengo hambre, ellos tienen hambre, usted tiene hambre",
+  "referencia": "RAE - Gramática de la lengua española, §§ 24.1-24.3"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "ortografia-errores-tipograficos",
+  "categoria": "ortografia",
+  "prioridad": 90,
+  "tipo": "regex",
+  "patron": "\\b(ez)\\b",
+  "banderasRegex": "gi",
+  "mensaje": "Error tipográfico. «Ez» no existe en español. La forma correcta es «es».",
+  "explicacionId": "exp-errores-tipograficos",
+  "habilitada": true,
+  "descripcion": "Detecta errores tipográficos comunes por proximidad de teclas.",
+  "ejemplos": [
+    { "incorrecto": "Ez un problema", "correcto": "Es un problema", "descripcion": "Z cercana a S en teclado" }
+  ],
+  "correcciones": [{ "reemplazo": "es" }],
+  "gruposCorreccion": [true]
+}

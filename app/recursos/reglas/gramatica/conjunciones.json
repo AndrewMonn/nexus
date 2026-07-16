@@ -1,0 +1,53 @@
+[
+  {
+    "id": "conjuncion-aunque-pero",
+    "categoria": "gramatica",
+    "prioridad": 72,
+    "tipo": "regex",
+    "patron": "\\b(aunque)\\s+[^.]*\\s+(pero)\\b",
+    "banderasRegex": "gi",
+    "condiciones": [],
+    "mensaje": "\"Aunque\" y \"pero\" no deben usarse en la misma oración. Use uno u otro.",
+    "explicacionId": "conjunciones",
+    "ejemplos": [
+      { "incorrecto": "aunque llueve pero salgo", "correcto": "aunque llueve, salgo" }
+    ],
+    "correcciones": [],
+    "habilitada": true,
+    "descripcion": "Conjunción aunque+pero redundante"
+  },
+  {
+    "id": "conjuncion-sino-no",
+    "categoria": "gramatica",
+    "prioridad": 75,
+    "tipo": "regex",
+    "patron": "\\b(no\\s+[^,]+,\\s+sino)\\b",
+    "banderasRegex": "gi",
+    "condiciones": [],
+    "mensaje": "\"Sino\" se usa para corregir: \"no X, sino Y\". Asegúrese de que la estructura sea correcta.",
+    "explicacionId": "conjunciones",
+    "ejemplos": [
+      { "incorrecto": "no es rojo, sino azul", "correcto": "no es rojo, sino azul" }
+    ],
+    "correcciones": [],
+    "habilitada": false,
+    "descripcion": "Conjunción sino (deshabilitada: caso válido)"
+  },
+  {
+    "id": "conjuncion-por-lo-tanto-mas",
+    "categoria": "gramatica",
+    "prioridad": 73,
+    "tipo": "regex",
+    "patron": "\\b(por\\s+lo\\s+tanto)\\s+[^.]*\\s+(por\\s+eso)\\b",
+    "banderasRegex": "gi",
+    "condiciones": [],
+    "mensaje": "\"Por lo tanto\" y \"por eso\" son redundantes en la misma oración.",
+    "explicacionId": "conjunciones",
+    "ejemplos": [
+      { "incorrecto": "por lo tanto, llueve, por eso no salgo", "correcto": "por lo tanto, no salgo" }
+    ],
+    "correcciones": [],
+    "habilitada": true,
+    "descripcion": "Conjunción por lo tanto + por eso redundante"
+  }
+]

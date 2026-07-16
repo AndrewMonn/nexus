@@ -1,3 +1,11 @@
+/**
+ * Estilos globales de NEXUS_WRITE.
+ *
+ * Importa Tailwind CSS v4 y define variables CSS personalizadas
+ * para modo claro/oscuro. El dark mode se aplica automáticamente
+ * según la preferencia del sistema (prefers-color-scheme).
+ */
+
 @import "tailwindcss";
 
 :root {

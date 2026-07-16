@@ -1,0 +1,9 @@
+{
+  "id": "concordancia-articulo",
+  "titulo": "Concordancia artículo-sustantivo",
+  "descripcion": "No se deben usar dos artículos juntos. Seleccione el artículo definido (el, la, los, las) o el indefinido (un, una, unos, unas), pero no ambos.",
+  "fundamento": "Los artículos determinan la sustantivo de manera excluyente. \"El un libro\" es gramaticalmente incorrecto porque ambos artículos intentan determinar el mismo sustantivo.",
+  "ejemploIncorrecto": "el un libro, las unas casas",
+  "ejemploCorrecto": "el libro, las casas",
+  "referencia": "RAE - Gramática de la lengua española, §§ 13.1-13.3"
+}

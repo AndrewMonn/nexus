@@ -1,0 +1,104 @@
+[
+  {
+    "id": "preposicion-en-base-a",
+    "categoria": "gramatica",
+    "prioridad": 78,
+    "tipo": "regex",
+    "patron": "\\b(en\\s+base\\s+a)\\b",
+    "banderasRegex": "gi",
+    "condiciones": [],
+    "mensaje": "La expresión correcta es \"con base en\", no \"en base a\".",
+    "explicacionId": "preposiciones",
+    "ejemplos": [
+      { "incorrecto": "en base a los resultados", "correcto": "con base en los resultados" }
+    ],
+    "correcciones": [{ "reemplazo": "con base en" }],
+    "habilitada": true,
+    "descripcion": "Preposición en base a → con base en"
+  },
+  {
+    "id": "preposicion-a-cargo-de",
+    "categoria": "gramatica",
+    "prioridad": 78,
+    "tipo": "regex",
+    "patron": "\\b(a\\s+cargo\\s+de)\\b",
+    "banderasRegex": "gi",
+    "condiciones": [],
+    "mensaje": "\"A cargo de\" es correcto solo si indica responsabilidad directa. En otros contextos, usar \"a cargo de\" o reformular.",
+    "explicacionId": "preposiciones",
+    "ejemplos": [
+      { "incorrecto": "a cargo de la empresa", "correcto": "a cargo de la empresa" }
+    ],
+    "correcciones": [{ "reemplazo": "a cargo de" }],
+    "habilitada": false,
+    "descripcion": "Preposición a cargo de (deshabilitada: caso válido)"
+  },
+  {
+    "id": "preposicion-de-acuerdo",
+    "categoria": "gramatica",
+    "prioridad": 80,
+    "tipo": "regex",
+    "patron": "\\b(de\\s+acuerdo)\\b",
+    "banderasRegex": "gi",
+    "condiciones": [],
+    "mensaje": "\"De acuerdo\" requiere la preposición \"con\" para indicar acuerdo con alguien: \"de acuerdo con\".",
+    "explicacionId": "preposiciones",
+    "ejemplos": [
+      { "incorrecto": "de acuerdo el informe", "correcto": "de acuerdo con el informe" }
+    ],
+    "correcciones": [{ "reemplazo": "de acuerdo con" }],
+    "habilitada": true,
+    "descripcion": "Preposición de acuerdo → de acuerdo con"
+  },
+  {
+    "id": "preposicion-acerca-de",
+    "categoria": "gramatica",
+    "prioridad": 75,
+    "tipo": "regex",
+    "patron": "\\b(acerca\\s+de)\\b",
+    "banderasRegex": "gi",
+    "condiciones": [],
+    "mensaje": "\"Acerca de\" es válido, pero \"concerniente a\" o \"respecto a\" son más formales.",
+    "explicacionId": "preposiciones",
+    "ejemplos": [
+      { "incorrecto": "acerca del tema", "correcto": "concerniente al tema" }
+    ],
+    "correcciones": [{ "reemplazo": "concerniente a" }],
+    "habilitada": false,
+    "descripcion": "Preposición acerca de (deshabilitada: acepción válida)"
+  },
+  {
+    "id": "preposicion-a-traves-de",
+    "categoria": "gramatica",
+    "prioridad": 80,
+    "tipo": "regex",
+    "patron": "\\b(a\\s+trav[eé]s\\s+de)\\b",
+    "banderasRegex": "gi",
+    "condiciones": [],
+    "mensaje": "\"A través de\" lleva tilde en la \"e\".",
+    "explicacionId": "preposiciones",
+    "ejemplos": [
+      { "incorrecto": "a traves de", "correcto": "a través de" }
+    ],
+    "correcciones": [{ "reemplazo": "a través de" }],
+    "habilitada": true,
+    "descripcion": "Preposición a traves de → a través de (tilde)"
+  },
+  {
+    "id": "preposicion-mediante",
+    "categoria": "gramatica",
+    "prioridad": 72,
+    "tipo": "regex",
+    "patron": "\\b(mediante\\s+de)\\b",
+    "banderasRegex": "gi",
+    "condiciones": [],
+    "mensaje": "\"Mediante\" no lleva preposición complementaria. Se usa \"mediante\" o \"por medio de\", no \"mediante de\".",
+    "explicacionId": "preposiciones",
+    "ejemplos": [
+      { "incorrecto": "mediante de", "correcto": "mediante" }
+    ],
+    "correcciones": [{ "reemplazo": "mediante" }],
+    "habilitada": true,
+    "descripcion": "Preposición mediante de → mediante"
+  }
+]

@@ -1,0 +1,9 @@
+{
+  "id": "exp-nombres-propios",
+  "titulo": "Tildes en nombres propios",
+  "descripcion": "Los nombres propios en español siguen las mismas reglas de acentuación que las demás palabras.",
+  "fundamento": "«Andrés», «José», «María», «García» son palabras llanas terminadas en vocal o N/S y llevan tilde obligatoria.",
+  "ejemploIncorrecto": "Soy Andres Garcia",
+  "ejemploCorrecto": "Soy Andrés García",
+  "referencia": "Ortografía de la lengua española (RAE)"
+}

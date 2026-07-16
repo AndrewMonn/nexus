@@ -1,0 +1,24 @@
+{
+  "id": "ortografia-dobles-consonantes",
+  "categoria": "ortografia",
+  "prioridad": 80,
+  "tipo": "regex",
+  "patron": "\\b(\\w+?)(ss|tt|bb|dd|ff|gg|pp)\\b",
+  "banderasRegex": "gi",
+  "mensaje": "Doble consonante innecesaria. En español moderno, solo RR y LL son dobles.",
+  "explicacionId": "exp-dobles-consonantes",
+  "habilitada": true,
+  "ejemplos": [
+    { "incorrecto": "escribirr", "correcto": "escribir", "descripcion": "Solo RR y LL son dobles" }
+  ],
+  "correcciones": [
+    { "reemplazo": "$1s" },
+    { "reemplazo": "$1t" },
+    { "reemplazo": "$1b" },
+    { "reemplazo": "$1d" },
+    { "reemplazo": "$1f" },
+    { "reemplazo": "$1g" },
+    { "reemplazo": "$1p" }
+  ],
+  "gruposCorreccion": [true, true, true, true, true, true, true]
+}

@@ -1,0 +1,10 @@
+{
+  "id": "exp-acento-diacritico",
+  "titulo": "Tilde diacrítica",
+  "descripcion": "La tilde diacrítica se utiliza para distinguir palabras homógrafas. Por ejemplo, «él» (pronombre personal) se escribe con tilde, mientras que «el» (artículo determinado) no la lleva.",
+  "fundamento": "Según la RAE, las palabras monosílabas que se escriben igual pero tienen diferentes funciones gramaticales se distinguen mediante el uso de la tilde diacrítica: él/el, tú/tu, mí/mi, sí/si, sé/se, etc.",
+  "ejemploIncorrecto": "Él me dijo que tu hermana vino.",
+  "ejemploCorrecto": "Él me dijo que tu hermana vino.",
+  "referencia": "RAE - Ortografía de la lengua española, cap. 4, §4.2",
+  "categoria": "ortografia"
+}

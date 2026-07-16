@@ -1,0 +1,9 @@
+{
+  "id": "exp-errores-tipograficos",
+  "titulo": "Errores tipográficos",
+  "descripcion": "Errores causados por la proximidad de teclas en el teclado o por intercambio de letras.",
+  "fundamento": "En español, las palabras «ez», «hoal», «qie» y «qe» no existen. Estos errores son comunes al escribir rápido.",
+  "ejemploIncorrecto": "Ez un problema hoal qie sabes",
+  "ejemploCorrecto": "Es un problema hola que sabes",
+  "referencia": "Ortografía de la lengua española (RAE)"
+}

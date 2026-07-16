@@ -1,0 +1,9 @@
+{
+  "id": "exp-confusion-gj",
+  "titulo": "Confusión entre G y J",
+  "descripcion": "G y J tienen usos distintos en español. G suave antes de E/I, J para sonido velar.",
+  "fundamento": "«Gente» se escribe con G. «Reloj» se escribe con J.",
+  "ejemploIncorrecto": "la gente tiene un relox",
+  "ejemploCorrecto": "la gente tiene un reloj",
+  "referencia": "Ortografía de la lengua española (RAE)"
+}

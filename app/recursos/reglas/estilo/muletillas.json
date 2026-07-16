@@ -1,0 +1,70 @@
+[
+  {
+    "id": "muletilla-pues",
+    "categoria": "estilo",
+    "prioridad": 30,
+    "tipo": "regex",
+    "patron": "\\b(pues)\\s",
+    "banderasRegex": "gi",
+    "condiciones": [],
+    "mensaje": "\"Pues\" es un conector coloquial que puede eliminarse o reemplazarse por \"por lo tanto\" o \"sin embargo\".",
+    "explicacionId": "muletillas",
+    "ejemplos": [
+      { "incorrecto": "pues bien", "correcto": "bien" }
+    ],
+    "correcciones": [{ "reemplazo": "" }],
+    "habilitada": true,
+    "descripcion": "Muletilla 'pues'"
+  },
+  {
+    "id": "muletilla-bueno",
+    "categoria": "estilo",
+    "prioridad": 30,
+    "tipo": "regex",
+    "patron": "\\b(bueno)\\s",
+    "banderasRegex": "gi",
+    "condiciones": [],
+    "mensaje": "\"Bueno\" al inicio de oración es una muletilla. Elimínelo para un texto más directo.",
+    "explicacionId": "muletillas",
+    "ejemplos": [
+      { "incorrecto": "bueno pues", "correcto": "" }
+    ],
+    "correcciones": [{ "reemplazo": "" }],
+    "habilitada": true,
+    "descripcion": "Muletilla 'bueno'"
+  },
+  {
+    "id": "muletilla-o-sea",
+    "categoria": "estilo",
+    "prioridad": 30,
+    "tipo": "regex",
+    "patron": "\\b(o sea)\\s",
+    "banderasRegex": "gi",
+    "condiciones": [],
+    "mensaje": "\"O sea\" es coloquial. En texto formal, use \"es decir\" o \"esto es\".",
+    "explicacionId": "muletillas",
+    "ejemplos": [
+      { "incorrecto": "o sea que", "correcto": "es decir que" }
+    ],
+    "correcciones": [{ "reemplazo": "" }],
+    "habilitada": true,
+    "descripcion": "Muletilla 'o sea'"
+  },
+  {
+    "id": "muletilla-asi-que",
+    "categoria": "estilo",
+    "prioridad": 30,
+    "tipo": "regex",
+    "patron": "\\b(así que)\\s",
+    "banderasRegex": "gi",
+    "condiciones": [],
+    "mensaje": "\"Así que\" puede reemplazarse por \"por lo tanto\" o \"en consecuencia\" en texto formal.",
+    "explicacionId": "muletillas",
+    "ejemplos": [
+      { "incorrecto": "así que voy", "correcto": "por lo tanto voy" }
+    ],
+    "correcciones": [{ "reemplazo": "" }],
+    "habilitada": true,
+    "descripcion": "Muletilla 'así que'"
+  }
+]

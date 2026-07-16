@@ -1,0 +1,35 @@
+{
+  "id": "ortografia-contracciones",
+  "categoria": "ortografia",
+  "prioridad": 85,
+  "tipo": "regex",
+  "patron": "\\b(de\\s+el)|(a\\s+el)\\b",
+  "banderasRegex": "gi",
+  "mensaje": "Contracción incorrecta. Use «del» en lugar de «de el» y «al» en lugar de «a el».",
+  "explicacionId": "exp-contracciones",
+  "habilitada": true,
+  "descripcion": "Detecta la no contracción de las preposiciones «de» y «a» con el artículo determinado «el». En español normativo, estas combinaciones deben contraerse.",
+  "ejemplos": [
+    {
+      "incorrecto": "Voy de el mercado",
+      "correcto": "Voy del mercado",
+      "descripcion": "Preposición + artículo determinado se contrae"
+    },
+    {
+      "incorrecto": "Voy a el cine",
+      "correcto": "Voy al cine",
+      "descripcion": "Preposición + artículo determinado se contrae"
+    }
+  ],
+  "correcciones": [
+    {
+      "reemplazo": "del",
+      "descripcion": "Reemplazar «de el» por «del»"
+    },
+    {
+      "reemplazo": "al",
+      "descripcion": "Reemplazar «a el» por «al»"
+    }
+  ],
+  "gruposCorreccion": [true, true]
+}

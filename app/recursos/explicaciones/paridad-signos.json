@@ -1,0 +1,9 @@
+{
+  "id": "paridad-signos",
+  "titulo": "Paridad de signos de puntuación",
+  "descripcion": "Todo signo de apertura debe tener su correspondiente cierre: () [] {} ¿? ¡! «» \"\" ''.",
+  "fundamento": "La paridad de signos es fundamental para la estructura gramatical del español. Los signos huérfanos producen confusión en la lectura. En español, ¿ y ¡ son obligatorios.",
+  "ejemploIncorrecto": "Hola (qué tal, ¿Cómo estás",
+  "ejemploCorrecto": "Hola (qué tal), ¿Cómo estás?",
+  "referencia": "RAE - Ortografía de la lengua española, cap. 4"
+}

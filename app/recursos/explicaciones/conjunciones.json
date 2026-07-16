@@ -1,0 +1,9 @@
+{
+  "id": "conjunciones",
+  "titulo": "Uso de conjunciones",
+  "descripcion": "Las conjunciones unen palabras u oraciones. Algunas combinaciones son redundantes o gramaticalmente incompatibles.",
+  "fundamento": "\"Aunque\" introduce una concesión y \"pero\" una adversidad. Usar ambos en la misma oración es redundante. \"Por lo tanto\" y \"por eso\" expresan la misma relación causal.",
+  "ejemploIncorrecto": "aunque llueve pero salgo, por lo tanto llueve por eso no salgo",
+  "ejemploCorrecto": "aunque llueve, salgo; por lo tanto, no salgo",
+  "referencia": "RAE - Gramática de la lengua española, §§ 49.1-49.3"
+}

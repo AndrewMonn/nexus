@@ -1,0 +1,9 @@
+{
+  "id": "sustantivos-vagos",
+  "titulo": "Sustantivos vagos",
+  "descripcion": "\"Cosas\", \"varias cosas\", \"algunas cosas\" son expresiones imprecisas. Use sustantivos específicos.",
+  "fundamento": "La precisión léxica mejora la claridad del texto. \"Cosas\" es un sustantivo tan general que no aporta información útil. Especifique con \"aspectos\", \"elementos\", \"factores\", \"detalles\".",
+  "ejemploIncorrecto": "varias cosas importantes, algunas cosas que hacer",
+  "ejemploCorrecto": "varios aspectos importantes, algunas tareas pendientes",
+  "referencia": "RAE - Diccionario panhispánico de dudas, entrada 'cosa'"
+}

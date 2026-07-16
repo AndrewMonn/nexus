@@ -1,0 +1,92 @@
+[
+  {
+    "id": "ser-estar-lugar",
+    "categoria": "gramatica",
+    "prioridad": 82,
+    "tipo": "regex",
+    "patron": "\\b(estar|está|están|estoy|estás|estamos|están)\\s+(en\\s+la\\s+universidad|en\\s+la\\s+escuela|en\\s+el\\s+trabajo|en\\s+casa|en\\s+la\\s+calle)",
+    "banderasRegex": "gi",
+    "condiciones": [],
+    "mensaje": "Para ubicación física se usa \"estar\": \"estoy en la universidad\".",
+    "explicacionId": "ser-estar",
+    "ejemplos": [
+      { "incorrecto": "soy en la universidad", "correcto": "estoy en la universidad" }
+    ],
+    "correcciones": [{ "reemplazo": "estoy" }],
+    "gruposCorreccion": [true],
+    "habilitada": true,
+    "descripcion": "Ser/estar: ubicación usa estar"
+  },
+  {
+    "id": "ser-estar-estado-animo",
+    "categoria": "gramatica",
+    "prioridad": 82,
+    "tipo": "regex",
+    "patron": "\\b(ser|soy|eres|es|somos|son)\\s+(triste|feliz|enfadado|cansado|aburrido|molesto|preocupado|contento|alegre|nervioso)",
+    "banderasRegex": "gi",
+    "condiciones": [],
+    "mensaje": "Para estados de ánimo o sentimientos transitorios se usa \"estar\": \"estoy triste\".",
+    "explicacionId": "ser-estar",
+    "ejemplos": [
+      { "incorrecto": "soy triste", "correcto": "estoy triste" }
+    ],
+    "correcciones": [{ "reemplazo": "estoy" }],
+    "gruposCorreccion": [true],
+    "habilitada": true,
+    "descripcion": "Ser/estar: estado de ánimo usa estar"
+  },
+  {
+    "id": "ser-estar-identidad",
+    "categoria": "gramatica",
+    "prioridad": 82,
+    "tipo": "regex",
+    "patron": "\\b(estar|está|estoy|estás|estamos|están)\\s+(médico|abogado|profesor|ingeniero|estudiante|arquitecto)",
+    "banderasRegex": "gi",
+    "condiciones": [],
+    "mensaje": "Para profesión u ocupación se usa \"ser\": \"soy médico\".",
+    "explicacionId": "ser-estar",
+    "ejemplos": [
+      { "incorrecto": "estoy médico", "correcto": "soy médico" }
+    ],
+    "correcciones": [{ "reemplazo": "soy" }],
+    "gruposCorreccion": [true],
+    "habilitada": true,
+    "descripcion": "Ser/estar: profesión usa ser"
+  },
+  {
+    "id": "ser-estar-calidad",
+    "categoria": "gramatica",
+    "prioridad": 80,
+    "tipo": "regex",
+    "patron": "\\b(estar|está|estoy|estás|estamos|están)\\s+(bueno|malo|grande|pequeño|alto|bajo|inteligente|bonito|feo|duro|blando)",
+    "banderasRegex": "gi",
+    "condiciones": [],
+    "mensaje": "Para cualidades permanentes se usa \"ser\": \"es alto\". \"Estar\" se usa para estados temporales: \"está bueno\".",
+    "explicacionId": "ser-estar",
+    "ejemplos": [
+      { "incorrecto": "está alto el edificio", "correcto": "es alto el edificio" }
+    ],
+    "correcciones": [{ "reemplazo": "es" }],
+    "gruposCorreccion": [true],
+    "habilitada": true,
+    "descripcion": "Ser/estar: cualidad permanente usa ser"
+  },
+  {
+    "id": "ser-estar-resultado",
+    "categoria": "gramatica",
+    "prioridad": 80,
+    "tipo": "regex",
+    "patron": "\\b(ser|soy|eres|es|somos|son)\\s+(resulto|resuelto|terminado|hecho|acabado|listo|preparado)",
+    "banderasRegex": "gi",
+    "condiciones": [],
+    "mensaje": "Para resultado de un proceso se usa \"estar\": \"está terminado\".",
+    "explicacionId": "ser-estar",
+    "ejemplos": [
+      { "incorrecto": "es terminado", "correcto": "está terminado" }
+    ],
+    "correcciones": [{ "reemplazo": "está" }],
+    "gruposCorreccion": [true],
+    "habilitada": true,
+    "descripcion": "Ser/estar: resultado de proceso usa estar"
+  }
+]

@@ -1,0 +1,92 @@
+[
+  {
+    "id": "concordancia-yo-tener",
+    "categoria": "gramatica",
+    "prioridad": 85,
+    "tipo": "regex",
+    "patron": "\\b(yo)\\s+(tiene|tiens|tene|tenemos|tienen)",
+    "banderasRegex": "gi",
+    "condiciones": [],
+    "mensaje": "Con \"yo\" se usa la primera persona: \"tengo\" (no \"tiene\" que es tercera persona).",
+    "explicacionId": "concordancia-sujeto-verbo",
+    "ejemplos": [
+      { "incorrecto": "yo tiene hambre", "correcto": "yo tengo hambre" }
+    ],
+    "correcciones": [{ "reemplazo": "tengo" }],
+    "gruposCorreccion": [true],
+    "habilitada": true,
+    "descripcion": "Concordancia yo + tener"
+  },
+  {
+    "id": "concordancia-el-tener",
+    "categoria": "gramatica",
+    "prioridad": 85,
+    "tipo": "regex",
+    "patron": "\\b(el|ella)\\s+(tengo|teng|tenemos|tienen)",
+    "banderasRegex": "gi",
+    "condiciones": [],
+    "mensaje": "Con \"él/ella\" se usa la tercera persona: \"tiene\".",
+    "explicacionId": "concordancia-sujeto-verbo",
+    "ejemplos": [
+      { "incorrecto": "él tengo razón", "correcto": "él tiene razón" }
+    ],
+    "correcciones": [{ "reemplazo": "tiene" }],
+    "gruposCorreccion": [true],
+    "habilitada": true,
+    "descripcion": "Concordancia él/ella + tener"
+  },
+  {
+    "id": "concordancia-nosotros-tener",
+    "categoria": "gramatica",
+    "prioridad": 85,
+    "tipo": "regex",
+    "patron": "\\b(nosotros|nosotras)\\s+(tiene|tienes|teng)",
+    "banderasRegex": "gi",
+    "condiciones": [],
+    "mensaje": "Con \"nosotros/nosotras\" se usa \"tenemos\".",
+    "explicacionId": "concordancia-sujeto-verbo",
+    "ejemplos": [
+      { "incorrecto": "nosotros tiene", "correcto": "nosotros tenemos" }
+    ],
+    "correcciones": [{ "reemplazo": "tenemos" }],
+    "gruposCorreccion": [true],
+    "habilitada": true,
+    "descripcion": "Concordancia nosotros + tener"
+  },
+  {
+    "id": "concordancia-ellos-tener",
+    "categoria": "gramatica",
+    "prioridad": 85,
+    "tipo": "regex",
+    "patron": "\\b(ellos|ellas)\\s+(tengo|tienes|tiene)",
+    "banderasRegex": "gi",
+    "condiciones": [],
+    "mensaje": "Con \"ellos/ellas\" se usan \"tienen\" (con n).",
+    "explicacionId": "concordancia-sujeto-verbo",
+    "ejemplos": [
+      { "incorrecto": "ellos tengo hambre", "correcto": "ellos tienen hambre" }
+    ],
+    "correcciones": [{ "reemplazo": "tienen" }],
+    "gruposCorreccion": [true],
+    "habilitada": true,
+    "descripcion": "Concordancia ellos + tener"
+  },
+  {
+    "id": "concordancia-usted-tener",
+    "categoria": "gramatica",
+    "prioridad": 85,
+    "tipo": "regex",
+    "patron": "\\b(usted|ustedes)\\s+(tengo|tienes)",
+    "banderasRegex": "gi",
+    "condiciones": [],
+    "mensaje": "\"Usted\" se conjuga como tercera persona: \"tiene\".",
+    "explicacionId": "concordancia-sujeto-verbo",
+    "ejemplos": [
+      { "incorrecto": "usted tengo hambre", "correcto": "usted tiene hambre" }
+    ],
+    "correcciones": [{ "reemplazo": "tiene" }],
+    "gruposCorreccion": [true],
+    "habilitada": true,
+    "descripcion": "Concordancia usted + tener"
+  }
+]

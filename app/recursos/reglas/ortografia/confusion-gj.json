@@ -1,0 +1,19 @@
+{
+  "id": "ortografia-confusion-gj",
+  "categoria": "ortografia",
+  "prioridad": 85,
+  "tipo": "regex",
+  "patron": "\\b(jente|relox)\\b",
+  "banderasRegex": "gi",
+  "mensaje": "Confusión G/J. Estas palabras se escriben con G o J según corresponda.",
+  "explicacionId": "exp-confusion-gj",
+  "habilitada": true,
+  "ejemplos": [
+    { "incorrecto": "la gente", "correcto": "la gente", "descripcion": "Gente con G" }
+  ],
+  "correcciones": [
+    { "reemplazo": "gente" },
+    { "reemplazo": "reloj" }
+  ],
+  "gruposCorreccion": [true, true]
+}

@@ -1,0 +1,24 @@
+[
+  {
+    "id": "sustantivo-vago-cosas",
+    "categoria": "estilo",
+    "prioridad": 20,
+    "tipo": "regex",
+    "patron": "\\b(cosas|varias cosas|algunas cosas)\\b",
+    "banderasRegex": "gi",
+    "condiciones": [],
+    "mensaje": "\"Cosas\" es un sustantivo vago. Especifique: \"aspectos\", \"elementos\", \"factores\", \"detalles\".",
+    "explicacionId": "sustantivos-vagos",
+    "ejemplos": [
+      { "incorrecto": "varias cosas", "correcto": "varios aspectos" }
+    ],
+    "correcciones": [
+      { "reemplazo": "varios aspectos" },
+      { "reemplazo": "algunos aspectos" },
+      { "reemplazo": "aspectos" }
+    ],
+    "gruposCorreccion": [true, false, false],
+    "habilitada": true,
+    "descripcion": "Sustantivo vago 'cosas'"
+  }
+]

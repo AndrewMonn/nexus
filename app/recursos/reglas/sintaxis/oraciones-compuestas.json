@@ -1,0 +1,53 @@
+[
+  {
+    "id": "oracion-compuesta-y-coma",
+    "categoria": "sintaxis",
+    "prioridad": 78,
+    "tipo": "regex",
+    "patron": "\\b(y)\\s+\\b(por\\s+eso|por\\s+lo\\tanto|sin\\s+embargo|no\\s+obstante|adem[aá]s)\\b",
+    "banderasRegex": "gi",
+    "condiciones": [],
+    "mensaje": "No se debe usar \"y\" antes de conectores como \"por eso\", \"sin embargo\". Use punto y seguido o punto y coma.",
+    "explicacionId": "oraciones-compuestas",
+    "ejemplos": [
+      { "incorrecto": "llueve y por eso no salgo", "correcto": "llueve; por eso, no salgo" }
+    ],
+    "correcciones": [],
+    "habilitada": true,
+    "descripcion": "Oración compuesta: y + conector"
+  },
+  {
+    "id": "oracion-compuesta-pero-coma",
+    "categoria": "sintaxis",
+    "prioridad": 78,
+    "tipo": "regex",
+    "patron": "^(?!.*[,;])\\s*\\w+\\s+(pero)\\s+\\w+",
+    "banderasRegex": "gm",
+    "condiciones": [],
+    "mensaje": "La conjunción \"pero\" en oraciones compuestas suele ir precedida de coma.",
+    "explicacionId": "oraciones-compuestas",
+    "ejemplos": [
+      { "incorrecto": "quería ir pero no pude", "correcto": "quería ir, pero no pude" }
+    ],
+    "correcciones": [],
+    "habilitada": true,
+    "descripcion": "Oración compuesta: pero sin coma"
+  },
+  {
+    "id": "oracion-compuesta-coma-es-splice",
+    "categoria": "sintaxis",
+    "prioridad": 80,
+    "tipo": "regex",
+    "patron": "^[^.!?]*,\\s*[^.!?]*$",
+    "banderasRegex": "gm",
+    "condiciones": [],
+    "mensaje": "Dos oraciones independientes unidas solo por coma (comsplice). Use punto y seguido, punto y coma o conjunción.",
+    "explicacionId": "oraciones-compuestas",
+    "ejemplos": [
+      { "incorrecto": "llueve mucho, no salgo", "correcto": "llueve mucho; no salgo" }
+    ],
+    "correcciones": [],
+    "habilitada": true,
+    "descripcion": "Oración compuesta: comsplice"
+  }
+]

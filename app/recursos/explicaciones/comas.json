@@ -1,0 +1,9 @@
+{
+  "id": "comas",
+  "titulo": "Uso de comas",
+  "descripcion": "La coma separa elementos, introduce pausas y delimita incisos. Su uso correcto mejora la claridad y evita ambigüedades.",
+  "fundamento": "La RAE recomienda coma antes de conjunciones adversativas como \"pero\", y antes de conectores como \"además\", \"sin embargo\" y \"por consiguiente\" cuando introducen incisos. La coma doble consecutiva es siempre un error.",
+  "ejemploIncorrecto": "es caro pero bueno, es bueno además es útil, compró pan, , leche",
+  "ejemploCorrecto": "es caro, pero bueno; es bueno, además, es útil; compró pan, leche",
+  "referencia": "RAE - Ortografía de la lengua española, §§ 4.2-4.4"
+}

@@ -1,0 +1,16 @@
+[
+  {
+    "id": "hunspell-ortografia-basica",
+    "categoria": "ortografia",
+    "prioridad": 70,
+    "tipo": "diccionario",
+    "patron": "",
+    "condiciones": [],
+    "mensaje": "La palabra no se encuentra en el diccionario",
+    "explicacionId": "hunspell-ortografia",
+    "ejemplos": [],
+    "correcciones": [],
+    "habilitada": true,
+    "descripcion": "Verificación ortográfica mediante nspell y dictionary-es"
+  }
+]

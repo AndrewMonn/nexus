@@ -1,0 +1,9 @@
+{
+  "id": "oraciones-compuestas",
+  "titulo": "Oraciones compuestas y nexos",
+  "descripcion": "Las oraciones compuestas unen dos o más proposiciones. La puntuación debe separar correctamente las cláusulas, y no deben usarse conectores redundantes.",
+  "fundamento": "La RAE señala que las oraciones compuestas coordinadas requieren puntuación adecuada: coma antes de conjunciones adversativas, punto y coma entre proposiciones con conectores. Unir dos oraciones independientes solo con coma (comsplice) es un error.",
+  "ejemploIncorrecto": "llueve y por eso no salgo, quería ir pero no pude, llueve mucho, no salgo",
+  "ejemploCorrecto": "llueve; por eso, no salgo; quería ir, pero no pude; llueve mucho; no salgo",
+  "referencia": "RAE - Gramática de la lengua española, §§ 48.1-48.4"
+}

@@ -1,0 +1,36 @@
+[
+  {
+    "id": "interrogacion-falta-cierre",
+    "categoria": "puntuacion",
+    "prioridad": 90,
+    "tipo": "regex",
+    "patron": "¿[^?]*$",
+    "banderasRegex": "gm",
+    "condiciones": [],
+    "mensaje": "La pregunta interrogativa carece de signo de cierre \"?\".",
+    "explicacionId": "interrogacion-exclamacion",
+    "ejemplos": [
+      { "incorrecto": "¿cómo estás", "correcto": "¿cómo estás?" }
+    ],
+    "correcciones": [],
+    "habilitada": true,
+    "descripcion": "Falta signo de interrogación de cierre"
+  },
+  {
+    "id": "exclamacion-falta-cierre",
+    "categoria": "puntuacion",
+    "prioridad": 90,
+    "tipo": "regex",
+    "patron": "¡[^!]*$",
+    "banderasRegex": "gm",
+    "condiciones": [],
+    "mensaje": "La exclamación carece de signo de cierre \"!\".",
+    "explicacionId": "interrogacion-exclamacion",
+    "ejemplos": [
+      { "incorrecto": "¡qué sorpresa", "correcto": "¡qué sorpresa!" }
+    ],
+    "correcciones": [],
+    "habilitada": true,
+    "descripcion": "Falta signo de exclamación de cierre"
+  }
+]

@@ -1,0 +1,9 @@
+{
+  "id": "oraciones-largas",
+  "titulo": "Oraciones largas",
+  "descripcion": "Oraciones con más de 30 palabras que dificultan la comprensión.",
+  "fundamento": "La lectura comprensiva se deteriora con oraciones excesivamente largas. El lector debe retener demasiada información antes de encontrar el final de la idea. Dividirlas mejora la claridad.",
+  "ejemploIncorrecto": "El proyecto que habíamos estado desarrollando durante los últimos meses ha sido finalmente aprobado por el comité directivo.",
+  "ejemploCorrecto": "El proyecto fue aprobado. Lo desarrollamos durante los últimos meses.",
+  "referencia": "RAE - Nueva gramática de la lengua española, § 47.1"
+}

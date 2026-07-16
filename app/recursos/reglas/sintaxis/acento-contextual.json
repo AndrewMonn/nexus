@@ -1,0 +1,164 @@
+[
+  {
+    "id": "acento-contextual-el",
+    "categoria": "sintaxis",
+    "prioridad": 80,
+    "tipo": "regex",
+    "patron": "\\b(el)\\s+(es|tiene|hace|va|puede|dijo|fue|será|está)",
+    "banderasRegex": "gi",
+    "condiciones": [],
+    "mensaje": "Sin tilde, \"el\" es artículo masculino. Con tilde, \"él\" es pronombre personal. Aquí funciona como sujeto.",
+    "explicacionId": "acento-contextual",
+    "ejemplos": [
+      { "incorrecto": "el es importante", "correcto": "él es importante" }
+    ],
+    "correcciones": [{ "reemplazo": "él" }],
+    "gruposCorreccion": [true, false, false, false, false, false, false, false],
+    "habilitada": true,
+    "descripcion": "Detecta 'el' usado como pronombre (sin tilde)"
+  },
+  {
+    "id": "acento-contextual-tu",
+    "categoria": "sintaxis",
+    "prioridad": 80,
+    "tipo": "regex",
+    "patron": "\\b(tu)\\s+(tienes|eres|puedes|haces|vas|sabes|quieres|dijiste)",
+    "banderasRegex": "gi",
+    "condiciones": [],
+    "mensaje": "Sin tilde, \"tu\" es posesivo. Con tilde, \"tú\" es pronombre personal. Antes de un verbo en segunda persona, se usa \"tú\".",
+    "explicacionId": "acento-contextual",
+    "ejemplos": [
+      { "incorrecto": "tu tienes razón", "correcto": "tú tienes razón" }
+    ],
+    "correcciones": [{ "reemplazo": "tú" }],
+    "gruposCorreccion": [true, false, false, false, false, false, false, false, false],
+    "habilitada": true,
+    "descripcion": "Detecta 'tu' usado como pronombre (sin tilde)"
+  },
+  {
+    "id": "acento-contextual-si",
+    "categoria": "sintaxis",
+    "prioridad": 80,
+    "tipo": "regex",
+    "patron": "\\b(si)\\s+(puedes|quieres|tienes|vas|sabes|dices|crees)",
+    "banderasRegex": "gi",
+    "condiciones": [],
+    "mensaje": "\"Si\" introduce condición. \"Sí\" es adverbio de afirmación. En este contexto parece afirmación.",
+    "explicacionId": "acento-contextual",
+    "ejemplos": [
+      { "incorrecto": "si puedes hacerlo", "correcto": "sí puedes hacerlo" }
+    ],
+    "correcciones": [{ "reemplazo": "sí" }],
+    "gruposCorreccion": [true, false, false, false, false, false, false, false],
+    "habilitada": true,
+    "descripcion": "Detecta 'si' usado como afirmación (sin tilde)"
+  },
+  {
+    "id": "acento-contextual-mas",
+    "categoria": "sintaxis",
+    "prioridad": 70,
+    "tipo": "regex",
+    "patron": "\\b(mas)\\s+(que|como|cuando|no|sino)",
+    "banderasRegex": "gi",
+    "condiciones": [],
+    "mensaje": "\"Mas\" es conjunción adversativa. \"Más\" es adverbio de cantidad.",
+    "explicacionId": "acento-contextual",
+    "ejemplos": [
+      { "incorrecto": "mas que", "correcto": "más que" }
+    ],
+    "correcciones": [{ "reemplazo": "más" }],
+    "gruposCorreccion": [true, false, false, false, false],
+    "habilitada": true,
+    "descripcion": "Detecta 'mas' donde se necesita 'más'"
+  },
+  {
+    "id": "acento-contextual-tambien",
+    "categoria": "sintaxis",
+    "prioridad": 70,
+    "tipo": "regex",
+    "patron": "\\b(tambien)\\b",
+    "banderasRegex": "gi",
+    "condiciones": [],
+    "mensaje": "Adverbio de añadido. En español lleva tilde siempre.",
+    "explicacionId": "acento-contextual",
+    "ejemplos": [
+      { "incorrecto": "tambien", "correcto": "también" }
+    ],
+    "correcciones": [{ "reemplazo": "también" }],
+    "gruposCorreccion": [true],
+    "habilitada": true,
+    "descripcion": "Detecta 'tambien' sin tilde"
+  },
+  {
+    "id": "acento-contextual-aun",
+    "categoria": "sintaxis",
+    "prioridad": 80,
+    "tipo": "regex",
+    "patron": "\\b(aun)\\s+(no|así|cuando|estaba|estoy|estamos)",
+    "banderasRegex": "gi",
+    "condiciones": [],
+    "mensaje": "\"Aun\" sin tilde significa \"incluso\". \"Aún\" con tilde significa \"todavía\".",
+    "explicacionId": "acento-contextual",
+    "ejemplos": [
+      { "incorrecto": "aun no", "correcto": "aún no" }
+    ],
+    "correcciones": [{ "reemplazo": "aún" }],
+    "gruposCorreccion": [true, false, false, false, false, false],
+    "habilitada": true,
+    "descripcion": "Detecta 'aun' donde se necesita 'aún'"
+  },
+  {
+    "id": "acento-contextual-como",
+    "categoria": "sintaxis",
+    "prioridad": 80,
+    "tipo": "regex",
+    "patron": "\\b(como)\\s+(si|cuando|para|más|menos)",
+    "banderasRegex": "gi",
+    "condiciones": [],
+    "mensaje": "En preguntas directas e indirectas, \"cómo\" lleva tilde.",
+    "explicacionId": "acento-contextual",
+    "ejemplos": [
+      { "incorrecto": "como si fuera", "correcto": "cómo si fuera" }
+    ],
+    "correcciones": [{ "reemplazo": "cómo" }],
+    "gruposCorreccion": [true, false, false, false, false, false],
+    "habilitada": true,
+    "descripcion": "Detecta 'como' interrogativo sin tilde"
+  },
+  {
+    "id": "acento-contextual-cuanto",
+    "categoria": "sintaxis",
+    "prioridad": 80,
+    "tipo": "regex",
+    "patron": "\\b(cuanto|cuantos|cuantas)\\b",
+    "banderasRegex": "gi",
+    "condiciones": [],
+    "mensaje": "En preguntas y exclamaciones, los interrogativos llevan tilde.",
+    "explicacionId": "acento-contextual",
+    "ejemplos": [
+      { "incorrecto": "cuanto cuesta", "correcto": "cuánto cuesta" }
+    ],
+    "correcciones": [{ "reemplazo": "cuánto" }],
+    "gruposCorreccion": [true, false, false],
+    "habilitada": true,
+    "descripcion": "Detecta 'cuanto/cuantos/cuantas' sin tilde"
+  },
+  {
+    "id": "acento-contextual-que",
+    "categoria": "sintaxis",
+    "prioridad": 80,
+    "tipo": "regex",
+    "patron": "\\b(que)\\s+(es|tiene|hace|fue|será|está|significa)",
+    "banderasRegex": "gi",
+    "condiciones": [],
+    "mensaje": "En preguntas directas, \"qué\" lleva tilde.",
+    "explicacionId": "acento-contextual",
+    "ejemplos": [
+      { "incorrecto": "que es eso", "correcto": "qué es eso" }
+    ],
+    "correcciones": [{ "reemplazo": "qué" }],
+    "gruposCorreccion": [true, false, false, false, false, false, false],
+    "habilitada": true,
+    "descripcion": "Detecta 'que' interrogativo sin tilde"
+  }
+]

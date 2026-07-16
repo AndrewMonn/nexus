@@ -1,0 +1,19 @@
+{
+  "id": "ortografia-confusion-szc",
+  "categoria": "ortografia",
+  "prioridad": 85,
+  "tipo": "regex",
+  "patron": "\\b(saser|prosesar)\\b",
+  "banderasRegex": "gi",
+  "mensaje": "Error de ortografía. La forma correcta usa C, no S.",
+  "explicacionId": "exp-confusion-szc",
+  "habilitada": true,
+  "ejemplos": [
+    { "incorrecto": "saser la tarea", "correcto": "hacer la tarea", "descripcion": "Hacer con H y C" }
+  ],
+  "correcciones": [
+    { "reemplazo": "hacer" },
+    { "reemplazo": "procesar" }
+  ],
+  "gruposCorreccion": [true, true]
+}

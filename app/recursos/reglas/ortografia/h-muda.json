@@ -1,0 +1,23 @@
+{
+  "id": "ortografia-h-muda",
+  "categoria": "ortografia",
+  "prioridad": 85,
+  "tipo": "regex",
+  "patron": "\\b(astado|echo|oi|ora|aver)\\b",
+  "banderasRegex": "gi",
+  "mensaje": "Error de H muda. Estas palabras llevan H.",
+  "explicacionId": "exp-h-muda",
+  "habilitada": true,
+  "descripcion": "Detecta palabras que llevan H pero se escriben sin ella.",
+  "ejemplos": [
+    { "incorrecto": "echo un trabajo", "correcto": "hecho un trabajo", "descripcion": "Hecho lleva H" }
+  ],
+  "correcciones": [
+    { "reemplazo": "estado" },
+    { "reemplazo": "hecho" },
+    { "reemplazo": "hoy" },
+    { "reemplazo": "hora" },
+    { "reemplazo": "haber" }
+  ],
+  "gruposCorreccion": [true, true, true, true, true]
+}

@@ -1,0 +1,9 @@
+{
+  "id": "redundancias",
+  "titulo": "Redundancias",
+  "descripcion": "Expresiones que repiten información ya contenida en otras palabras. Intensificadores con adjetivos absolutos, verbos genéricos con sustantivos vagos.",
+  "fundamento": "La redundancia debilita la escritura al agregar palabras que no aportan significado nuevo. \"Realmente importante\" es simplemente \"importante\". \"Hacer una actividad\" es \"realizar\" o \"desarrollar\".",
+  "ejemploIncorrecto": "realmente importante, de hecho es cierto, absolutamente necesario",
+  "ejemploCorrecto": "importante, es cierto, necesario",
+  "referencia": "RAE - Diccionario panhispánico de dudas, entrada 'realmente'"
+}

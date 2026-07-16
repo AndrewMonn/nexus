@@ -1,0 +1,9 @@
+{
+  "id": "puntuacion-duplicada",
+  "titulo": "Puntuación duplicada",
+  "descripcion": "Signos de puntuación escritos dos o más veces seguidas. La elipsis usa tres puntos (...), nunca cuatro o más.",
+  "fundamento": "La RAE establece que la elipsis se escribe con tres puntos suspensivos. Cuatro o más puntos son un error tipográfico. Un punto después de signo de interrogación o exclamación es redundante.",
+  "ejemploIncorrecto": "hola.... amigo, ¿Qué?.",
+  "ejemploCorrecto": "hola... amigo, ¿Qué?",
+  "referencia": "RAE - Ortografía de la lengua española, cap. 4, § 4.3"
+}

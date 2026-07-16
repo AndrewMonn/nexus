@@ -1,0 +1,9 @@
+{
+  "id": "exp-abreviaturas-informales",
+  "titulo": "Abreviaturas informales",
+  "descripcion": "Abreviaturas de chat y SMS no son apropiadas en texto formal.",
+  "fundamento": "«Pq» = «porque», «xq» = «porque», «tmb» = «también». En escritura formal se debe escribir la palabra completa.",
+  "ejemploIncorrecto": "pq no vienes tmb",
+  "ejemploCorrecto": "porque no vienes también",
+  "referencia": "Convenciones de escritura formal en español"
+}

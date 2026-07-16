@@ -1,0 +1,42 @@
+[
+  {
+    "id": "regionalismos-voseo",
+    "categoria": "regionalismos",
+    "prioridad": 50,
+    "tipo": "lista",
+    "patron": "vos tenés, vos sos, vos querés, vos podés, vos tenés que",
+    "condiciones": [],
+    "mensaje": "Uso de voseo: considerar variante regional",
+    "explicacionId": "voseo-regionalismo",
+    "ejemplos": [
+      {
+        "incorrecto": "vos tenés que ir",
+        "correcto": "tú tienes que ir",
+        "descripcion": "Variante tuteo para español neutro"
+      }
+    ],
+    "correcciones": [],
+    "habilitada": true,
+    "descripcion": "Detecta formas de voseo para variante regional"
+  },
+  {
+    "id": "regionalismos-voseo-imperativo",
+    "categoria": "regionalismos",
+    "prioridad": 50,
+    "tipo": "lista",
+    "patron": "vení, andá, decí, hacé, salí, poné, traé",
+    "condiciones": [],
+    "mensaje": "Imperativo de voseo: considerar variante regional",
+    "explicacionId": "voseo-imperativo",
+    "ejemplos": [
+      {
+        "incorrecto": "andá a la tienda",
+        "correcto": "ve a la tienda",
+        "descripcion": "Imperativo tuteo para español neutro"
+      }
+    ],
+    "correcciones": [],
+    "habilitada": true,
+    "descripcion": "Detecta imperativos de voseo para variante regional"
+  }
+]

@@ -1,0 +1,73 @@
+[
+  {
+    "id": "redundancia-realmente",
+    "categoria": "estilo",
+    "prioridad": 25,
+    "tipo": "regex",
+    "patron": "\\b(realmente)\\s",
+    "banderasRegex": "gi",
+    "condiciones": [],
+    "mensaje": "\"Realmente\" es un intensificador que frecuentemente no aporta significado.",
+    "explicacionId": "redundancias",
+    "ejemplos": [
+      { "incorrecto": "realmente importante", "correcto": "importante" }
+    ],
+    "correcciones": [{ "reemplazo": "" }],
+    "habilitada": true,
+    "descripcion": "Redundancia 'realmente'"
+  },
+  {
+    "id": "redundancia-de-hecho",
+    "categoria": "estilo",
+    "prioridad": 25,
+    "tipo": "regex",
+    "patron": "\\b(de hecho)\\s",
+    "banderasRegex": "gi",
+    "condiciones": [],
+    "mensaje": "\"De hecho\" es un conector que frecuentemente puede eliminarse sin cambiar el sentido.",
+    "explicacionId": "redundancias",
+    "ejemplos": [
+      { "incorrecto": "de hecho es cierto", "correcto": "es cierto" }
+    ],
+    "correcciones": [{ "reemplazo": "" }],
+    "habilitada": true,
+    "descripcion": "Redundancia 'de hecho'"
+  },
+  {
+    "id": "redundancia-intensificador",
+    "categoria": "estilo",
+    "prioridad": 25,
+    "tipo": "regex",
+    "patron": "\\b(absolutamente|totalmente|completamente|enteramente|sumamente)\\s+(necesario|importante|fundamental|básico|esencial)",
+    "banderasRegex": "gi",
+    "condiciones": [],
+    "mensaje": "Combinar un intensificador con un adjetivo que ya implica intensidad es redundante.",
+    "explicacionId": "redundancias",
+    "ejemplos": [
+      { "incorrecto": "absolutamente necesario", "correcto": "necesario" }
+    ],
+    "correcciones": [{ "reemplazo": "$2" }],
+    "gruposCorreccion": [false, true],
+    "habilitada": true,
+    "descripcion": "Intensificador + adjetivo redundante"
+  },
+  {
+    "id": "redundancia-verbal",
+    "categoria": "estilo",
+    "prioridad": 25,
+    "tipo": "regex",
+    "patron": "\\b(hacer)\\s+(una|el|lo|los|las)\\s+(actividad|tarea|trabajo|labor)\\b",
+    "banderasRegex": "gi",
+    "condiciones": [],
+    "mensaje": "\"Hacer una actividad\" es redundante. Use un verbo más específico: \"ejecutar\", \"cumplir\", \"desarrollar\".",
+    "explicacionId": "redundancias",
+    "ejemplos": [
+      { "incorrecto": "hacer una actividad", "correcto": "desarrollar una actividad" }
+    ],
+    "correcciones": [
+      { "reemplazo": "desarrollar $2 $3" }
+    ],
+    "habilitada": true,
+    "descripcion": "Redundancia verbal 'hacer + actividad'"
+  }
+]

@@ -1,0 +1,9 @@
+{
+  "id": "ser-estar",
+  "titulo": "Uso de ser y estar",
+  "descripcion": "Ser y estar son copulativas con usos distintos. Ser se usa para identidad, cualidades permanentes y profesión. Estar se usa para ubicación, estados de ánimo y resultados.",
+  "fundamento": "La RAE distingue los usos de ser y estar: ser para esencia e identidad (\"soy médico\"), estar para estado y situación (\"estoy en casa\"). El uso incorrecto altera el significado de la oración.",
+  "ejemploIncorrecto": "soy en la universidad, estoy triste soy triste, soy médico",
+  "ejemploCorrecto": "estoy en la universidad, estoy triste, soy médico",
+  "referencia": "RAE - Gramática de la lengua española, §§ 25.1-25.4"
+}

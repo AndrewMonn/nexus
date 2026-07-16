@@ -1,0 +1,9 @@
+{
+  "id": "voz-pasiva",
+  "titulo": "Voz pasiva con 'por'",
+  "descripcion": "Construcciones pasivas con \"fue hecho por\", \"fue realizado por\", etc. La voz activa es más clara y concisa.",
+  "fundamento": "La construcción pasiva sufre+participio+por es gramaticalmente correcta pero frecuentemente puede reemplazarse por la voz activa, que es más directa y fácil de leer.",
+  "ejemploIncorrecto": "fue hecho por Juan, fue realizado por el equipo",
+  "ejemploCorrecto": "Juan lo hizo, el equipo lo realizó",
+  "referencia": "RAE - Gramática de la lengua española, §§ 32.4-32.6"
+}

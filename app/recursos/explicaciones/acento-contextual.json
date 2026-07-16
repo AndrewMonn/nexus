@@ -1,0 +1,9 @@
+{
+  "id": "acento-contextual",
+  "titulo": "Acentuación contextual",
+  "descripcion": "Palabras que cambian de significado según lleven o no tilde. El/él, tu/tú, si/sí, más/mas, aún/aun, cómo/como, qué/que, cuánto/cuanto.",
+  "fundamento": "En español, la tilde diferencia pronombres de artículos (él/el), posesivos de pronombres (tu/tú), condicionales de afirmativos (si/sí), y conjunctiones de adverbios (mas/más). El contexto determina cuál se necesita.",
+  "ejemploIncorrecto": "el es importante, tu tienes razón, si puedes hacerlo",
+  "ejemploCorrecto": "él es importante, tú tienes razón, sí puedes hacerlo",
+  "referencia": "RAE - Ortografía de la lengua española, cap. 4"
+}

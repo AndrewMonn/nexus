@@ -1,0 +1,10 @@
+{
+  "id": "exp-contracciones",
+  "titulo": "Contracciones del artículo",
+  "descripcion": "En español, las preposiciones «de» y «a» se contraen con el artículo determinado «el» formando «del» y «al» respectivamente.",
+  "fundamento": "La contracción es obligatoria en español normativo. Las formas contractas «del» y «al» son las únicas admitidas por la RAE cuando la preposición va seguida del artículo determinado masculino singular.",
+  "ejemploIncorrecto": "El libro de el autor es interesante. Fue a el cine.",
+  "ejemploCorrecto": "El libro del autor es interesante. Fue al cine.",
+  "referencia": "RAE - Ortografía de la lengua española, cap. 8, §8.1",
+  "categoria": "ortografia"
+}

@@ -1,0 +1,9 @@
+{
+  "id": "exp-confusion-bv",
+  "titulo": "Confusión entre B y V",
+  "descripcion": "En español, B y V representan sonidos diferentes. Muchas palabras se confunden por error.",
+  "fundamento": "El verbo «volver» se escribe con V. «Bamos» no existe; la forma correcta es «vamos». «Bida» se escribe «vida».",
+  "ejemploIncorrecto": "Bamos a bolver la bida",
+  "ejemploCorrecto": "Vamos a volver la vida",
+  "referencia": "Ortografía de la lengua española (RAE)"
+}

@@ -1,0 +1,9 @@
+{
+  "id": "exp-confusion-szc",
+  "titulo": "Confusión entre S, Z y C",
+  "descripcion": "C antes de E/I suena como S. Z y C antes de O/A suenan como S en Latinoamérica.",
+  "fundamento": "«Hacer» se escribe con H y C. «Procesar» se escribe con C.",
+  "ejemploIncorrecto": "saser la prosesar",
+  "ejemploCorrecto": "hacer la tarea procesar",
+  "referencia": "Ortografía de la lengua española (RAE)"
+}

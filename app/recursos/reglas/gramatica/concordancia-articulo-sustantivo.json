@@ -1,0 +1,38 @@
+[
+  {
+    "id": "concordancia-articulo-un",
+    "categoria": "gramatica",
+    "prioridad": 90,
+    "tipo": "regex",
+    "patron": "\\b(el|la)\\s+(un|una)\\b",
+    "banderasRegex": "gi",
+    "condiciones": [],
+    "mensaje": "No se usan dos artículos juntos. Seleccione uno: \"el libro\" o \"un libro\".",
+    "explicacionId": "concordancia-articulo",
+    "ejemplos": [
+      { "incorrecto": "el un libro", "correcto": "el libro" }
+    ],
+    "correcciones": [{ "reemplazo": "$1" }],
+    "gruposCorreccion": [true, false],
+    "habilitada": true,
+    "descripcion": "Artículo definido + indefinido juntos (singular)"
+  },
+  {
+    "id": "concordancia-articulo-unos",
+    "categoria": "gramatica",
+    "prioridad": 90,
+    "tipo": "regex",
+    "patron": "\\b(los|las)\\s+(unos|unas)\\b",
+    "banderasRegex": "gi",
+    "condiciones": [],
+    "mensaje": "No se usan dos artículos juntos. Seleccione uno.",
+    "explicacionId": "concordancia-articulo",
+    "ejemplos": [
+      { "incorrecto": "los unos libros", "correcto": "los libros" }
+    ],
+    "correcciones": [{ "reemplazo": "$1" }],
+    "gruposCorreccion": [true, false],
+    "habilitada": true,
+    "descripcion": "Artículo definido + indefinido juntos (plural)"
+  }
+]

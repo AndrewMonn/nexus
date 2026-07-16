@@ -1,0 +1,9 @@
+{
+  "id": "exp-h-muda",
+  "titulo": "H muda en español",
+  "descripcion": "La H en español es muda pero obligatoria en muchas palabras.",
+  "fundamento": "«Hecho» (del verbo hacer) lleva H. «Estado» (participio de estar) no lleva H. «Hoy» y «hora» llevan H.",
+  "ejemploIncorrecto": "echo un trabajo oi a la ora",
+  "ejemploCorrecto": "hecho un trabajo hoy a la hora",
+  "referencia": "Ortografía de la lengua española (RAE)"
+}

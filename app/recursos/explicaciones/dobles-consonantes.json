@@ -1,0 +1,9 @@
+{
+  "id": "exp-dobles-consonantes",
+  "titulo": "Dobles consonantes",
+  "descripcion": "En español moderno, las únicas dobles consonantes permitidas son RR y LL.",
+  "fundamento": "Palabras como «escribirr», «clasee», «perrro» llevan doble consonante innecesaria.",
+  "ejemploIncorrecto": "escribirr unaclase perrro",
+  "ejemploCorrecto": "escribir una clase perro",
+  "referencia": "Ortografía de la lengua española (RAE)"
+}

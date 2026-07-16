@@ -1,0 +1,9 @@
+{
+  "id": "mayusculas-post-puntuacion",
+  "titulo": "Mayúscula después de punto",
+  "descripcion": "Después de un punto, la siguiente palabra debe comenzar con mayúscula.",
+  "fundamento": "La RAE establece que después de punto se escribe mayúscula. Esto marca el inicio de una nueva oración y facilita la lectura.",
+  "ejemploIncorrecto": "hola. amigo",
+  "ejemploCorrecto": "hola. Amigo",
+  "referencia": "RAE - Ortografía de la lengua española, cap. 2, § 2.2"
+}
